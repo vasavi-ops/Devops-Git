@@ -1,1 +1,13 @@
- hi hello 
+Class3
+--------
+git add . ---->all and hidden files move form working area to stag
+git add * ----> only all files move 
+remove unwanted last created new file ---> git clean -n --it will give info about what its going to delete 
+git clean -f --will actually remove the file 
+
+working -----------> stag-------------------------------------------------------->local-------------------->remote 
+              git reset <file>                                                git revert commit id 
+              git reset (it will get all files to working form staging)       new file --->file will be deleted and if its                                                                                  modified file only the changes gets deleted .
+keep confidential files in .gitignore file 
+fork  the code and remove the .git folder then the branch name will go 
+git init and our branch master will be seen and push the code to our branch with new repository 

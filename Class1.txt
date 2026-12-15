@@ -11,3 +11,29 @@ working -----------> stag-------------------------------------------------------
 keep confidential files in .gitignore file 
 fork  the code and remove the .git folder then the branch name will go 
 git init and our branch master will be seen and push the code to our branch with new repository 
+
+Branching things 
+------------
+list the branches: git branch
+create : git branch uat 
+delete : git branch -d uat 
+update : git branch -m uat uat1 
+switch to another branch : git checkout uat 
+create and checkout : git checkout -b test 
+
+Merge :
+dev :v1
+f1:v3 
+1st see the difference form dev : git diff f1
+then merge : git merge f1 
+commit and push 
+
+push all branches code to git : git push <aliasbranch> --all 
+to see all remote branches : git branch -r 
+to delete the branch : git push <aliasbranch> :f1(branch we wanted to delete is f1): check the message after that 
+
+to know from which branch my branch has been created 
+ git log --oneline --graph --all --decorate 
+git reflog show <branchname>----it will show form which branch out branch is created 
+
+

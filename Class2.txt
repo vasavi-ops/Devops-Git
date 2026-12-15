@@ -1,0 +1,30 @@
+project releases are 
+
+major-------------- minor--------- patch 
+every 2 months     everymonth         as per the requirement 
+tag:  backup the code with this ---its for release 
+git tag <tag-name>
+to see the tags ---> git tag 
+push --> git push <aliasbn> <tagname>
+push all the tags --->git push <aliasBN> --tags
+
+create release for the tags and branch 
+ stash(temporary code storage)
+ --------------------------------
+create a file 
+git stash save "monitoring"--it works for only existing file not for the new file 
+to see the stashes ---> git stash list 
+git checkout main 
+ unstash 
+---------
+git stash list 
+git stash apply <stashid>
+drop the stash ---> git stash drop <stash-id>
+pop --> unstash and delete the stash
+
+git stash pop <stash-id>
+
+delete all stashes --> git stash clear 
+
+reset the changes of a file ---> git restore <file>
+file should be commited 

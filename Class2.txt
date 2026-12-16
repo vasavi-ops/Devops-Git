@@ -21,10 +21,30 @@ git stash list
 git stash apply <stashid>
 drop the stash ---> git stash drop <stash-id>
 pop --> unstash and delete the stash
-
 git stash pop <stash-id>
-
 delete all stashes --> git stash clear 
 
 reset the changes of a file ---> git restore <file>
 file should be commited 
+ class6 and 7 th
+---------------------
+git best practices:
+
+1. dont commit the code middle of work ,commit once everything is ready 
+2.Test your code before commit 
+3.give meaningful commit msg 
+4.Avoid merge conflicts with having proper communication with developers
+5.for merge use pr with approvals 
+6.delete the old branches which are not useful 
+7.delete the old stashes 
+
+ Merging strategies:
+---------------------
+1.fast forward merge ---> 
+master --->c1---c2 ---same file and the changes should be the commit 
+                 git checkout to bugfix --->c3----c4----same file and changes should be commit 
+git checkout master and git merge bugfix 
+validation: see the merge message it should be fast forward 
+2.
+
+                   

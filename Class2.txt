@@ -47,4 +47,22 @@ git checkout master and git merge bugfix
 validation: see the merge message it should be fast forward 
 2.
 
-                   
+
+Not only with pat with ssh-key we can push the code to git 
+------------------------------------------------------------
+1. all knowhosts and ids are stored in .ssh folder 
+cd ~/.ssh/
+rm -rf id*-->all ids will be removed 
+generate public and private with background default algorithm(ed25519)
+ssh-keygen
+with rsa algorithm 
+ssh-keygen -t rsa 
+change the created rsa algorithm to kkdevops 
+ssh-keygen  -t rsa -f ~/.ssh/kkdevops
+
+cat pub key and add that one to ui -->settings -->ssh and gpg keys 
+check the connectin : ssh -T git@github.com 
+and after that server deatils will be stored in know_host files  
+now push the code  with ssh -->git remote add jio <url>
+
+
